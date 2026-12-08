@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StudySpark | Syllabus to Flashcards</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script defer src="script.js"></script>
+</head><body><div class="shell">
+<header class="hero"><nav><a class="brand" href="#">✦ StudySpark</a><span>● Your personal study space</span></nav>
+<div class="hero-content"><div><small>LEARN SMARTER · REMEMBER LONGER</small><h1>Turn your syllabus into<br><em>exam-ready flashcards.</em></h1>
+<p>Upload notes, import a webpage, or paste study material. Create quick 2-mark and detailed 4-mark practice cards.</p><a href="#import">Start learning ↓</a></div>
+<div class="hero-art"><div class="back-card">✧<small>REMEMBER</small></div><div class="front-card"><b>Q</b><h2>What will you learn today?</h2><small>YOUR NEXT BIG IDEA</small></div></div></div></header>
+<main>
+<section class="stats"><article><span>▤</span><p>Total cards</p><strong id="totalCount">0</strong></article><article><span>✓</span><p>Known cards</p><strong id="knownCount">0</strong></article><article><span>◷</span><p>Due for review</p><strong id="dueCount">0</strong></article></section>
+<section class="panel" id="import"><div class="heading"><div><small>STEP 01</small><h2>Bring your study material</h2><p>Choose a PDF, import a webpage, or paste your notes.</p></div><b>📚</b></div>
+<div class="import-grid">
+<label class="upload" for="pdfInput"><span class="big-icon">⇧</span><b>Upload a PDF</b><small>Choose lecture notes or syllabus</small><span id="fileName" class="chip">PDF file · Select to browse</span><input id="pdfInput" type="file" accept="application/pdf,.pdf"></label>
+<div class="url-box"><span class="big-icon blue">↗</span><b>Import from a URL</b><small>Paste a publicly accessible webpage</small><div class="url-row"><input id="urlInput" type="url" placeholder="https://example.com/your-notes"><button id="importUrlBtn" class="dark">Import</button></div><small class="muted">Some sites block browser access (CORS). If so, paste their text below.</small></div></div>
+<div class="or">OR PASTE YOUR NOTES</div><label class="field-label" for="topicInput">Subject or chapter name</label><input id="topicInput" class="input" placeholder="e.g. Database Management Systems">
+<label class="field-label" for="notesInput">Lecture notes / syllabus topics</label><textarea id="notesInput" placeholder="Paste your notes here. For best results, put each definition, key point, or topic on a separate line..."></textarea>
+<div class="generate-row"><span id="sourceStatus" aria-live="polite">No material imported yet.</span><button id="generateBtn" class="primary">✨ Generate flashcards</button></div></section>
+<section class="panel" id="deck"><div class="heading"><div><small>STEP 02</small><h2>Your exam practice deck</h2><p>Cards are arranged in one horizontal row. Select a card to reveal its answer.</p></div><span id="deckCount" class="chip">0 cards</span></div>
+<div class="toolbar"><div class="filters"><button class="filter active" data-filter="all">All cards</button><button class="filter" data-filter="2">2 marks</button><button class="filter" data-filter="4">4 marks</button><button class="filter" data-filter="due">Due now</button><button class="filter" data-filter="known">Known</button></div><button id="shuffleBtn" class="light">⤨ Shuffle</button></div>
+<div id="flashcardList" class="flashcards"><div class="empty"><span>✧</span><h3>Your cards will appear here</h3><p>Import or paste study material, then click Generate flashcards.</p></div></div>
+<div class="deck-footer"><span id="showingCount">Waiting for your first deck</span><button id="clearBtn" class="clear">Clear deck</button></div></section>
+<section class="how"><small>HOW IT WORKS</small><h2>Small steps. Strong memory.</h2><div class="how-grid"><article><b>01</b><h3>Add your material</h3><p>Upload a PDF, paste a URL, or enter notes.</p></article><article><b>02</b><h3>Generate questions</h3><p>Create short 2-mark and detailed 4-mark cards.</p></article><article><b>03</b><h3>Review regularly</h3><p>Rate each answer to schedule your next review.</p></article></div></section>
+</main><footer>Made for curious minds ✦ StudySpark</footer></div><div id="toast" class="toast" role="status"></div></body></html>
